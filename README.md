@@ -1,10 +1,25 @@
 # 조민우 · 백엔드 개발자
 
-Java와 Spring으로 서버를 만들고, 그 기능을 쓰는 앱까지 직접 구현합니다. 통신이 끊기거나 같은 요청이 두 번 들어와도 데이터가 어긋나지 않는 서버를 만드는 데 관심이 있습니다.
+궁금한 것은 직접 만들어 보며 배우고, 막히면 원인을 찾을 때까지 파고드는 백엔드 개발자입니다. 주로 Java와 Spring을 쓰고, 필요한 기술은 새로 익혀 앱까지 만들어 왔습니다.
 
 [포트폴리오](https://jjominu.github.io/capstone-presentations/portfolio/) · [이메일](mailto:whdkfma1456@naver.com)
 
+## 기술
+
+**백엔드**<br><img src="assets/badges/java.svg" height="26" alt="Java"> <img src="assets/badges/spring-boot.svg" height="26" alt="Spring Boot"> <img src="assets/badges/spring-mvc.svg" height="26" alt="Spring MVC"> <img src="assets/badges/jpa.svg" height="26" alt="Spring Data JPA"> <img src="assets/badges/mybatis.svg" height="26" alt="MyBatis"> <img src="assets/badges/egovframe.svg" height="26" alt="전자정부프레임워크">
+
+**데이터**<br><img src="assets/badges/postgresql.svg" height="26" alt="PostgreSQL"> <img src="assets/badges/postgis.svg" height="26" alt="PostGIS"> <img src="assets/badges/redis.svg" height="26" alt="Redis"> <img src="assets/badges/kafka.svg" height="26" alt="Kafka">
+
+**앱**<br><img src="assets/badges/react-native.svg" height="26" alt="React Native"> <img src="assets/badges/typescript.svg" height="26" alt="TypeScript"> <img src="assets/badges/swift.svg" height="26" alt="Swift"> <img src="assets/badges/firebase.svg" height="26" alt="Firebase">
+
 ## 대표 프로젝트
+
+<p align="center">
+  <a href="https://jjominu.github.io/capstone-presentations/runtodo/"><img src="assets/screens/runtodo.jpg" width="31%" alt="RunToDo에서 달린 경로를 지도에 재생하는 화면"></a>
+  <a href="https://jjominu.github.io/capstone-presentations/myosicdan/"><img src="assets/screens/myosicdan.jpg" width="31%" alt="묘식단의 반려묘 건강평가 화면"></a>
+  <a href="https://github.com/jjominu/LivingLab"><img src="assets/screens/livinglab.jpg" width="31%" alt="LivingLab에서 주변 푸드트럭을 지도로 찾는 화면"></a>
+</p>
+<p align="center"><sub>왼쪽부터 RunToDo, 묘식단, LivingLab</sub></p>
 
 ### [RunToDo](https://jjominu.github.io/capstone-presentations/runtodo/) · 러닝 기록과 AI 코칭 앱
 
@@ -16,24 +31,24 @@ Java와 Spring으로 서버를 만들고, 그 기능을 쓰는 앱까지 직접 
 
 `Java 21` `Spring Boot` `Kafka` `Redis` `PostgreSQL` `React Native` `Swift`
 
+### [묘식단](https://jjominu.github.io/capstone-presentations/myosicdan/) · 반려묘 건강 관리 앱
+
+2026년 상반기 캡스톤 디자인 · 2인 팀([팀 소개](https://github.com/MyoSicdan)) · 🏆 **캡스톤 디자인 경진대회 우수상**
+
+- 검사표에서 OCR로 읽은 수치를 원본과 비교하고 고칠 수 있는 화면을 만들었습니다.
+- 체중과 혈액검사 수치의 변화를 그래프로 보여 줍니다.
+
+`React Native` `TypeScript` `Swift` `Firebase`
+
 ### [LivingLab](https://github.com/jjominu/LivingLab) · 푸드트럭 지도 앱 ‘길맛’
 
-2025년 7~8월 · 3인 팀 · **2025 RISE X UIC 경진대회 최우수상**
+2025년 7~8월 · 3인 팀 · 🏆 **2025 RISE X UIC 경진대회 최우수상**
 
 - PostGIS 공간 쿼리로 지도에 보이는 범위 안에서 영업 중인 트럭을 찾습니다.
 - 영업을 시작하고 종료할 때 트럭의 위치와 상태를 함께 갱신합니다.
 - 관심 있는 트럭을 구독하고 해지하는 기능을 앱과 서버에 연결했습니다.
 
 `Java 17` `Spring Boot` `PostGIS` `React Native`
-
-### [묘식단](https://jjominu.github.io/capstone-presentations/myosicdan/) · 반려묘 건강 관리 앱
-
-2026년 상반기 캡스톤 디자인 · 2인 팀([팀 소개](https://github.com/MyoSicdan)) · **캡스톤 디자인 경진대회 우수상**
-
-- 검사표에서 OCR로 읽은 수치를 원본과 비교하고 고칠 수 있는 화면을 만들었습니다.
-- 체중과 혈액검사 수치의 변화를 그래프로 보여 줍니다.
-
-`React Native` `TypeScript` `Swift` `Firebase`
 
 ### [CodingAutoTest](https://github.com/CodingAutoTest/coding-backend-spring) · 코딩 테스트 플랫폼
 
@@ -47,17 +62,11 @@ Java와 Spring으로 서버를 만들고, 그 기능을 쓰는 앱까지 직접 
 
 | 기간 | 내용 |
 | --- | --- |
-| 2025.09 ~ 2025.12 | **올포랜드** 해양SI 부서 SW개발 인턴 |
 | 2026.03 ~ 2026.08 | **따손방문요양센터** 홈페이지 외주 제작. 현재 [ddason.co.kr](https://ddason.co.kr)에서 운영 중 |
+| 2025.09 ~ 2025.12 | **올포랜드** 해양SI 부서 SW개발 인턴 |
 
 ## 수상과 자격
 
-- 2025 RISE X UIC 경진대회 최우수상, 부산창조경제혁신센터 대표이사상 (길맛, 2025.08)
 - 2026학년도 1학기 캡스톤 디자인 경진대회 우수상 (묘식단, 2026.06)
+- 2025 RISE X UIC 경진대회 최우수상, 부산창조경제혁신센터 대표이사상 (길맛, 2025.08)
 - 정보처리기사 (2026.09), SQL 개발자 SQLD (2025.04)
-
-## 기술
-
-- **백엔드**: Java, Spring Boot, Spring MVC, 전자정부프레임워크, Spring Data JPA, MyBatis
-- **데이터**: PostgreSQL, PostGIS, Redis, Kafka
-- **앱**: React Native, TypeScript, Swift
