@@ -33,7 +33,7 @@
 
 ### [묘식단](https://jjominu.github.io/capstone-presentations/myosicdan/) · 반려묘 건강 관리 앱
 
-2026년 상반기 캡스톤 디자인 · 2인 팀([팀 소개](https://github.com/MyoSicdan)) · 🏆 **캡스톤 디자인 경진대회 우수상**
+2026년 상반기 캡스톤 디자인 · 2인 팀 · [코드](https://github.com/MyoSicdan/Myosicdan) · [팀 소개](https://github.com/MyoSicdan) · 🏆 **캡스톤 디자인 경진대회 우수상**
 
 - 검사표에서 OCR로 읽은 수치를 원본과 비교하고 고칠 수 있는 화면을 만들었습니다.
 - 체중과 혈액검사 수치의 변화를 그래프로 보여 줍니다.
